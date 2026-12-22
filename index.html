@@ -20,6 +20,7 @@
     href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
+  <link rel="preload" as="image" href="assets/hero-fence.webp" type="image/webp" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -128,7 +129,10 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-media" aria-hidden="true">
-        <img src="assets/hero-fence.jpg" alt="Custom cedar privacy fence in a Texas backyard" />
+        <picture>
+          <source srcset="assets/hero-fence.webp" type="image/webp" />
+          <img src="assets/hero-fence.jpg" width="1344" height="756" fetchpriority="high" decoding="sync" alt="Custom cedar privacy fence in a Texas backyard" />
+        </picture>
         <div class="hero-overlay"></div>
       </div>
 
@@ -207,7 +211,10 @@
           <!-- Wood Fencing -->
           <article class="service-card" data-category="fencing">
             <div class="service-img-wrap">
-              <img src="assets/wood-fence.jpg" alt="Board-on-board cedar wood privacy fence" loading="lazy" />
+              <picture>
+                <source srcset="assets/wood-fence.webp" type="image/webp" />
+                <img src="assets/wood-fence.jpg" width="880" height="660" alt="Board-on-board cedar wood privacy fence" loading="lazy" decoding="async" />
+              </picture>
               <span class="service-tag">Most Popular</span>
             </div>
             <div class="service-body">
@@ -227,7 +234,10 @@
           <!-- Wrought Iron / Metal -->
           <article class="service-card" data-category="fencing">
             <div class="service-img-wrap">
-              <img src="assets/iron-fence.jpg" alt="Black wrought iron ornamental fence and driveway gate" loading="lazy" />
+              <picture>
+                <source srcset="assets/iron-fence.webp" type="image/webp" />
+                <img src="assets/iron-fence.jpg" width="880" height="660" alt="Black wrought iron ornamental fence and driveway gate" loading="lazy" decoding="async" />
+              </picture>
               <span class="service-tag">Commercial &amp; Estate</span>
             </div>
             <div class="service-body">
@@ -247,7 +257,10 @@
           <!-- Vinyl Fencing -->
           <article class="service-card" data-category="fencing">
             <div class="service-img-wrap">
-              <img src="assets/vinyl-fence.jpg" alt="White vinyl privacy fence in backyard" loading="lazy" />
+              <picture>
+                <source srcset="assets/vinyl-fence.webp" type="image/webp" />
+                <img src="assets/vinyl-fence.jpg" width="880" height="660" alt="White vinyl privacy fence in backyard" loading="lazy" decoding="async" />
+              </picture>
               <span class="service-tag">Low Maintenance</span>
             </div>
             <div class="service-body">
@@ -267,7 +280,10 @@
           <!-- Decks & Patio Covers -->
           <article class="service-card" data-category="structures">
             <div class="service-img-wrap">
-              <img src="assets/patio-deck.jpg" alt="Custom cedar patio cover and backyard deck" loading="lazy" />
+              <picture>
+                <source srcset="assets/patio-deck.webp" type="image/webp" />
+                <img src="assets/patio-deck.jpg" width="880" height="660" alt="Custom cedar patio cover and backyard deck" loading="lazy" decoding="async" />
+              </picture>
               <span class="service-tag">Outdoor Living</span>
             </div>
             <div class="service-body">
@@ -497,35 +513,50 @@
 
         <div class="gallery-grid">
           <figure class="gallery-item gallery-wide" tabindex="0" data-caption="Horizontal cedar privacy fence at golden hour — sleek lines and warm architectural grain.">
-            <img src="assets/hero-fence.jpg" alt="Horizontal cedar wood privacy fence" loading="lazy" />
+            <picture>
+              <source srcset="assets/hero-fence.webp" type="image/webp" />
+              <img src="assets/hero-fence.jpg" width="1344" height="756" alt="Horizontal cedar wood privacy fence" loading="lazy" decoding="async" />
+            </picture>
             <figcaption>
               <strong>Horizontal Cedar Privacy</strong>
               <span>Residential Backyard &middot; Spring, TX</span>
             </figcaption>
           </figure>
           <figure class="gallery-item" tabindex="0" data-caption="Board-on-board Western red cedar with top cap, trim rail, and clean bottom clearance.">
-            <img src="assets/wood-fence.jpg" alt="Board-on-board wood privacy fence with cap and trim" loading="lazy" />
+            <picture>
+              <source srcset="assets/wood-fence.webp" type="image/webp" />
+              <img src="assets/wood-fence.jpg" width="880" height="660" alt="Board-on-board wood privacy fence with cap and trim" loading="lazy" decoding="async" />
+            </picture>
             <figcaption>
               <strong>Board-on-Board Cap &amp; Trim</strong>
               <span>Privacy Fence &middot; The Woodlands</span>
             </figcaption>
           </figure>
           <figure class="gallery-item" tabindex="0" data-caption="Powder-coated black wrought iron perimeter fence and matching double driveway gate.">
-            <img src="assets/iron-fence.jpg" alt="Black wrought iron ornamental fence and gate" loading="lazy" />
+            <picture>
+              <source srcset="assets/iron-fence.webp" type="image/webp" />
+              <img src="assets/iron-fence.jpg" width="880" height="660" alt="Black wrought iron ornamental fence and gate" loading="lazy" decoding="async" />
+            </picture>
             <figcaption>
               <strong>Ornamental Iron &amp; Gate</strong>
               <span>Perimeter Security &middot; Oak Ridge North</span>
             </figcaption>
           </figure>
           <figure class="gallery-item" tabindex="0" data-caption="Low-maintenance white vinyl privacy fence offering crisp curb appeal year-round.">
-            <img src="assets/vinyl-fence.jpg" alt="White vinyl privacy fence" loading="lazy" />
+            <picture>
+              <source srcset="assets/vinyl-fence.webp" type="image/webp" />
+              <img src="assets/vinyl-fence.jpg" width="880" height="660" alt="White vinyl privacy fence" loading="lazy" decoding="async" />
+            </picture>
             <figcaption>
               <strong>White Vinyl Privacy</strong>
               <span>Backyard Enclosure &middot; Klein, TX</span>
             </figcaption>
           </figure>
           <figure class="gallery-item" tabindex="0" data-caption="Custom cedar patio cover and backyard deck integrated seamlessly with new privacy fencing.">
-            <img src="assets/patio-deck.jpg" alt="Custom cedar patio cover and outdoor deck" loading="lazy" />
+            <picture>
+              <source srcset="assets/patio-deck.webp" type="image/webp" />
+              <img src="assets/patio-deck.jpg" width="880" height="660" alt="Custom cedar patio cover and outdoor deck" loading="lazy" decoding="async" />
+            </picture>
             <figcaption>
               <strong>Cedar Patio Cover &amp; Deck</strong>
               <span>Outdoor Living &middot; North Houston</span>
